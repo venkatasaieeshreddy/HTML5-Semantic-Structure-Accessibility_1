@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta
+        name="viewport"
+        content="width=device-width, initial-scale=1.0"
+    >
+
+    <title>John Doe | Front-End Developer Portfolio</title>
+
+    <meta
+        name="description"
+        content="Portfolio of John Doe, Front-End Developer specializing in accessible and responsive web applications."
+    >
+
+    <meta
+        name="keywords"
+        content="portfolio, web developer, front-end developer, HTML, CSS, JavaScript"
+    >
+
+    <meta name="author" content="John Doe">
+
+    <link rel="canonical" href="https://yourdomain.com">
+
+    <meta property="og:title" content="John Doe Portfolio">
+    <meta property="og:description" content="Accessible and modern web development portfolio.">
+    <meta property="og:type" content="website">
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            line-height: 1.6;
+            margin: 0;
+        }
+
+        .skip-link {
+            position: absolute;
+            left: -9999px;
+        }
+
+        .skip-link:focus {
+            left: 10px;
+            top: 10px;
+            background: #000;
+            color: #fff;
+            padding: 10px;
+            z-index: 1000;
+        }
+
+        nav ul {
+            display: flex;
+            gap: 1rem;
+            list-style: none;
+            padding: 1rem;
+        }
+
+        section {
+            padding: 2rem;
+        }
+
+        footer {
+            padding: 1rem;
+            text-align: center;
+            background: #f4f4f4;
+        }
+    </style>
+</head>
+
+<body>
+
+<a href="#main-content" class="skip-link">
+    Skip to Main Content
+</a>
+
+<header role="banner">
+    <h1>John Doe</h1>
+    <p>Front-End Developer</p>
+
+    <nav aria-label="Primary Navigation">
+        <ul>
+            <li><a href="index.html" aria-current="page">Home</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="contact.html">Contact</a></li>
+        </ul>
+    </nav>
+</header>
+
+<main id="main-content">
+
+    <section aria-labelledby="hero-heading">
+        <h2 id="hero-heading">Welcome to My Portfolio</h2>
+
+        <p>
+            I build accessible, responsive, and user-friendly web applications.
+        </p>
+    </section>
+
+    <section aria-labelledby="projects-heading">
+        <h2 id="projects-heading">Featured Projects</h2>
+
+        <article>
+            <h3>Project One</h3>
+            <p>
+                Accessible e-commerce website built using semantic HTML.
+            </p>
+        </article>
+
+        <article>
+            <h3>Project Two</h3>
+            <p>
+                Responsive dashboard application with WCAG compliance.
+            </p>
+        </article>
+    </section>
+
+</main>
+
+<footer>
+    <p>&copy; 2026 John Doe. All Rights Reserved.</p>
+</footer>
+
+</body>
+</html>
